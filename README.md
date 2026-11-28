@@ -135,7 +135,7 @@ I'm expanding my portfolio toward **production-oriented AI engineering**, with a
 │  🤖 Agentic AI Systems                   │
 │  📊 AI-powered Data Applications         │
 │  ⚙️ ML APIs & Deployment                 │
-│  🐳 Dockerized AI Applications            │
+│  🐳 Dockerized AI Applications           │
 │                                          │
 └──────────────────────────────────────────┘
 ```
