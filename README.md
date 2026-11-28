@@ -125,7 +125,6 @@ An AI-powered agricultural platform that detects crop diseases from leaf images 
 ![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 
 `Generative AI` · `Large Language Models` · `Prompt Engineering` · `Embeddings` · `Retrieval-Augmented Generation` · `Vector Databases` · `AI Agents` · `Agentic AI`
-**LLMs · Prompt Engineering · RAG · Embeddings · Vector Databases · AI Agents · Agentic AI · LLM Applications**
 
 ### ⚙️ Backend & Development
 
@@ -137,7 +136,6 @@ An AI-powered agricultural platform that detects crop diseases from leaf images 
 
 `REST APIs` · `Application Development` · `Version Control` · `Containerization`
 
-**REST APIs · Git · GitHub · Docker · Database Integration**
 
 ### 🗄️ Databases & Tools
 
