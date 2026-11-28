@@ -1,13 +1,20 @@
 # 👋 Hi, I'm Rajesh
 
-### Data Scientist · GenAI Engineer · AI/ML Engineer
+### Data Scientist · GenAI Engineer · AI/ML Engineer · LLM Engineer
 
-I build **practical AI and data-driven applications** that combine **Python, SQL, Machine Learning, Deep Learning, Generative AI, and Agentic AI** to solve real-world problems.
+ **Building AI that Solves Real-World Problems.**
 
-I'm particularly interested in building intelligent systems that can **analyze data, reason over information, automate workflows, and turn complex problems into usable applications.**
+I'm passionate about building **intelligent, practical AI and data-driven applications** that combine **Advanced Python, SQL, Machine Learning algorithms, Deep Learning, modern Generative AI, and Agentic AI** to transform complex data into meaningful insights and practical solutions that solve real-world problems.
 
-📍 Bengaluru, India  
-🎯 Open to **Data Scientist · GenAI · AI/ML · LLM / RAG** opportunities
+I enjoy building intelligent systems that can **analyze data, reason over information, automate workflows, and turn complex problems into usable applications.**
+
+- 🔭 Building AI-powered applications and intelligent systems.
+- 🧠 Exploring Large Language Models, RAG, and Agentic AI.
+- 📊 Interested in Data Science, Predictive Analytics, and ML Engineering.
+- ⚙️ Focused on developing scalable, practical AI solutions.
+- 🌱 Continuously learning and exploring emerging AI technologies.
+- 📍 Bengaluru, India  
+- 🎯 Open to **Data Scientist · GenAI · AI/ML · LLM · RAG** opportunities
 
 ---
 
@@ -94,28 +101,48 @@ An AI-powered agricultural platform that detects crop diseases from leaf images 
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
-### Data Science & Machine Learning
+### Data Science & Analytics
 
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)
 
 **Statistics · Exploratory Data Analysis · Feature Engineering · Machine Learning · Model Evaluation · Predictive Analytics**
 
-### Generative AI & AI Engineering
+### 🤖 Machine Learning & Deep Learning
 
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+
+`Supervised Learning` · `Unsupervised Learning` · `Model Evaluation` · `Feature Selection` · `Neural Networks` · `Computer Vision`
+
+### 🧬 Generative AI & LLM Engineering
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+
+`Generative AI` · `Large Language Models` · `Prompt Engineering` · `Embeddings` · `Retrieval-Augmented Generation` · `Vector Databases` · `AI Agents` · `Agentic AI`
 **LLMs · Prompt Engineering · RAG · Embeddings · Vector Databases · AI Agents · Agentic AI · LLM Applications**
 
-### Backend & Development
+### ⚙️ Backend & Development
 
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+`REST APIs` · `Application Development` · `Version Control` · `Containerization`
 
 **REST APIs · Git · GitHub · Docker · Database Integration**
 
-### Databases
+### 🗄️ Databases & Tools
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 **MySQL · PostgreSQL · MongoDB · SQL · Database Design**
 
