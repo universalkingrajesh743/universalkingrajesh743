@@ -186,6 +186,11 @@ I'm expanding my portfolio toward **production-oriented AI engineering**, with a
 ## 📈Statistics
 
 <p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
+</p> 
+
+<p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=universalkingrajesh743&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=universalkingrajesh743&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 </p>
