@@ -183,13 +183,12 @@ I'm expanding my portfolio toward **production-oriented AI engineering**, with a
 
 # 📈 GitHub Activity
 
-## 📈Statistics
-
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=universalkingrajesh743&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=universalkingrajesh743&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <img src="./profile/stats.svg" height="165" alt="GitHub Statistics" />
+  <img src="./profile/top-langs.svg" height="165" alt="Top Languages" />
 </p>
+
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=universalkingrajesh743&theme=tokyonight&hide_border=true" width="70%" />
