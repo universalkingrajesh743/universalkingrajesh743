@@ -183,10 +183,14 @@ I'm expanding my portfolio toward **production-oriented AI engineering**, with a
 
 # 📈 GitHub Activity
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=universalkingrajesh743&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=universalkingrajesh743&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
-</p>
+## 📈Statistics
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=universalkingrajesh743&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=universalkingrajesh743\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" height="165" alt="GitHub Statistics" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=universalkingrajesh743&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=universalkingrajesh743\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" alt="Top Languages" /> \</p>
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=universalkingrajesh743&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=universalkingrajesh743\&theme=tokyonight\&hide_border=true)" height="165" alt="GitHub Contribution Streak" /> \</p>
+
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=universalkingrajesh743&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=universalkingrajesh743\&theme=tokyo-night\&hide_border=true)" width="95%" alt="GitHub Contribution Activity Graph" /> \</p>
+
 
 ---
 
