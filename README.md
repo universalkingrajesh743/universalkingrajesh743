@@ -173,11 +173,16 @@ I'm expanding my portfolio toward **production-oriented AI engineering**, with a
 
 # 📜 Certifications
 
-- 🏅  Oracle Cloud Infrastructure (OCI) Certified Data Science Professional
+- 🏅 Oracle Cloud Infrastructure (OCI) Certified Data Science Professional
 - 🤖 Oracle Cloud Infrastructure Certified AI Foundations Associate
 - 🗄️ Microsoft Certified: Fabric Analytics Engineer Associate
 - 🧠 Oracle Agentic AI Certified Foundations Associate
 - ✨ Oracle Cloud Infrastructure (OCI) Certified Generative AI Professional
+- 🌱 Google X IIM Calcutta X Accenture LearnVantage DigiPivot 2026 FrontRunner
+- 🎖️ Microsoft Certified: Fabric Data Engineer Associate
+- 🥇 Microsoft Certified: SQL AI Developer Associate
+- 🏆 Python & Advanced SQL Certified by Kaggle
+- 👑 Academy Accreditation AI Agents & Generative AI Fundamentals By DataBricks 
 
 ---
 
