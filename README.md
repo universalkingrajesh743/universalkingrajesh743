@@ -93,6 +93,63 @@ An AI-powered agricultural platform that detects crop diseases from leaf images 
 
 ---
 
+
+## 📡 Real-Time Public Sentiment Intelligence Platform
+
+> **Data Engineering + Machine Learning + NLP + Generative AI + Business Intelligence**
+
+An end-to-end AI-powered sentiment intelligence platform that monitors public opinions about technology brands by collecting information from news sources, YouTube comments, and RSS feeds. Transforms unstructured public opinions into actionable business intelligence through sentiment analysis, predictive analytics, anomaly detection, and LLM-powered insights.
+
+### Key capabilities
+
+- 🌐 Multi-source public data ingestion from News APIs, YouTube, and RSS feeds.
+- 🔄 Kafka-based event ingestion and MinIO-based data lakehouse.
+- 🧠 RoBERTa-powered sentiment classification using Hugging Face Transformers.
+- 🏷️ Automated topic detection and sentiment trend analysis.
+- 📊 Brand comparison, sentiment drift, and anomaly detection.
+- 🔮 Prophet-based predictive forecasting of brand mention volumes.
+- ✨ LLM-powered executive summaries and AI analyst chat.
+- 🚨 Automated Slack and email notifications.
+- 📈 Interactive analytics dashboard with real-time-oriented insights.
+- ⚙️ Prometheus and Grafana monitoring and observability.
+
+### Technology
+
+`Python` `Apache Kafka` `ClickHouse` `MinIO` `Parquet` `RoBERTa` `Hugging Face` `NLP` `Facebook Prophet` `Generative AI` `LLMs` `Groq API` `FastAPI` `React` `Tailwind CSS` `Docker` `Prometheus` `Grafana`
+
+🔗 **[View Project](https://github.com/universalkingrajesh743/sentiment-intelligence-platform)**
+
+---
+
+## 🛡️ FakeGuard — AI Fake News Detection & Source Credibility System
+
+> **Deep Learning + NLP + Explainable AI + Generative AI + Full-Stack Development**
+
+An AI-powered misinformation detection and source credibility verification platform that combines transformer-based machine learning, Natural Language Processing, Explainable AI, and Generative AI to analyse news content and evaluate information credibility. Integrates multiple external fact-checking sources and LLM-powered analysis to generate evidence-based credibility assessments.
+
+### Key capabilities
+
+- 🧠 Fine-tuned DistilBERT-based fake news classification using PyTorch.
+- 🔍 Multi-source fact verification using NewsAPI, GNews, Wikipedia, and Google Fact Check Tools.
+- ✨ Google Gemini-powered AI-assisted claim analysis.
+- 📊 Evidence-based credibility scoring with FAKE, REAL, and UNCERTAIN verdicts.
+- 🔬 Explainable AI with word-level prediction importance.
+- 🏷️ NLP-based Named Entity Recognition and claim extraction using spaCy.
+- 🌍 Multilingual text analysis supporting Hindi, Odia, and Bengali.
+- 🚩 Sensationalism detection and potentially misleading language analysis.
+- 📱 WhatsApp forward checker and Chrome browser extension.
+- 📈 Interactive analytics dashboard and personal detection history.
+- 🔐 JWT authentication with Django REST APIs.
+
+### Technology
+
+`Python` `PyTorch` `DistilBERT` `Hugging Face` `Scikit-learn` `NLP` `spaCy` `Explainable AI` `Google Gemini` `Django` `Django REST Framework` `Next.js` `React` `TypeScript` `PostgreSQL` `Redis` `Docker`
+
+🔗 **[View Project](https://github.com/universalkingrajesh743/fakeguard)**
+
+---
+
+
 # 🧠 Technical Skills
 
 ### Programming
